@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SwiftCart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>SwiftCart</h1>
+  <div>
+    <button onclick="toggleDark()">🌙</button>
+    <button onclick="openCart()">🛒 Cart (<span id="count">0</span>)</button>
+  </div>
+</header>
+
+<section class="products">
+
+<div class="product">
+<img src="https://via.placeholder.com/200">
+<h3>LED Light Strips</h3>
+<p>$19.99</p>
+<button onclick="addToCart('LED Light Strips',19.99)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/200">
+<h3>Phone Stand</h3>
+<p>$14.99</p>
+<button onclick="addToCart('Phone Stand',14.99)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://via.placeholder.com/200">
+<h3>Wireless Charger</h3>
+<p>$29.99</p>
+<button onclick="addToCart('Wireless Charger',29.99)">Add to Cart</button>
+</div>
+
+</section>
+
+<div id="cart" class="cart">
+<h2>Your Cart</h2>
+<ul id="cartItems"></ul>
+<button onclick="closeCart()">Close</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
